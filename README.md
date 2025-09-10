@@ -1,2 +1,55 @@
-# Clipboardtool
-A desktop clipboard for Windows system, which records the history of the clipboard and facilitates repeated copying and pasting.
+# Clipboard Tool
+
+这是一个Windows悬浮剪贴板工具，具有以下功能：
+
+- 悬浮置顶窗口，无边框、可拖动
+- 实时监听剪贴板内容
+- 显示剪贴板历史记录
+- 双击复制任意历史记录项
+- 支持快捷键操作
+
+## 系统要求
+
+- Windows 10 或更高版本
+- .NET 8 运行时
+
+## 编译和运行
+
+### 方法一：使用命令行
+
+1. 确保已安装 .NET 8 SDK
+2. 打开命令提示符或 PowerShell
+3. 导航到项目目录
+4. 运行以下命令编译项目：
+
+```
+dotnet build
+```
+
+5. 运行以下命令启动应用程序：
+
+```
+dotnet run
+```
+
+### 方法二：使用构建脚本
+
+1. 双击 `build.bat` 编译项目
+2. 双击 `run.bat` 启动应用程序
+
+### 方法三：直接运行
+
+编译后，可以直接运行生成的可执行文件。
+
+## 使用说明
+
+- 使用 `Ctrl+Shift+V` 显示/隐藏窗口
+- 使用 `Esc` 隐藏窗口
+- 双击任意历史记录项可将其复制回剪贴板
+
+## 功能特点
+
+- 自动过滤空值和重复项
+- 最多保留50条历史记录
+- 支持深色模式（根据系统设置自动切换）
+- 圆角窗口设计，美观现代

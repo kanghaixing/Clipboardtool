@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net7.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <StartupObject>ClipboardTool.App</StartupObject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="icon\pin_icon.png" />
+    <Resource Include="icon\close_icon.png" />
+    <Resource Include="icon\clear_icon.png" />
+  </ItemGroup>
+
+</Project>
